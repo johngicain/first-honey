@@ -110,8 +110,8 @@
           "type": "column",
           "settings": {
             "image": "shopify://shop_images/Asset_13.svg",
-            "title": "MGO certified",
-            "text": "<p>Lab tested and certified to provide 600+ MGO (methylglyoxal), the compound unique to Manuka honey, and known for its beneficial antibacterial properties.</p>",
+            "title": "Medical-grade certified",
+            "text": "<p>Lab tested and certified to meet ISO 13485 standards for medical devices and wound care products.</p>",
             "link_label": "",
             "link": "",
             "card_style_dark": false,
